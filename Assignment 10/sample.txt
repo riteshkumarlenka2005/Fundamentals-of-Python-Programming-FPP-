@@ -1,0 +1,7 @@
+Python is a programming language.
+It is easy to learn.
+Python supports multiple paradigms.
+It is widely used in data science.
+Python has a large community.
+It is open source and free.
+Python is versatile and powerful.
